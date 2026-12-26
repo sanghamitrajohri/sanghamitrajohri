@@ -12,15 +12,6 @@ At **Armada** I build hardware-aware inference systems that decide which model, 
 - Real-time computer vision, from the cloud to edge devices
 - Lately: making AI agents faster and cheaper to run
 
-### Featured work
-
-| Project | |
-|---|---|
-| [AgentCoz](https://github.com/sanghamitrajohri/agentcoz) | Autotuner that picks how each agent tool call should run, then verifies the gain live. 1.29× faster on an unseen agent. |
-| [RecoverIQ](https://github.com/sanghamitrajohri/recoveriq) | Cost-aware recovery for AI coding agents. 42.9 clean fixes per dollar vs 25.3 for hand-written rules. |
-| [KV&nbsp;caching](https://github.com/sanghamitrajohri/Systems_ML) | 2× faster token generation, with Nsight profiling of the Llama decode layer. |
-| [GDN&nbsp;kernels](https://github.com/sanghamitrajohri/track-c-gdn) | Gated DeltaNet GPU kernels, MLSys 2026 contest. |
-
 ### Connect
 
 [Website](https://sanghamitrajohri.github.io/) · [LinkedIn](https://www.linkedin.com/in/sanghamitra-johri/) · [Google Scholar](https://scholar.google.com/citations?user=mle4mlAAAAAJ&hl=en)
