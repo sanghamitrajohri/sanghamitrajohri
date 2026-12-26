@@ -1,46 +1,34 @@
-👋 **Welcome to my GitHub!**
+## Hi, I'm Sanghamitra 👋
 
-I am a Master of Science graduate in Electrical Engineering with a specialization in Computer Vision and Robotics from the University of Washington, Seattle. My passion lies in leveraging cutting-edge technology to solve real-world problems, particularly in the field of autonomous systems and drones.
+I'm an **AI Inference Engineer at Armada** (Bellevue, WA), building real-time computer-vision and multimodal inference systems on NVIDIA GPUs. I work on where performance is actually lost — memory bandwidth, CPU–GPU synchronization, batching — from cloud A100s down to Jetson boards on drones.
 
-### 🌟 About Me
+- ⚡ Scaled production vision pipelines from **10 to 100+ concurrent video streams** on A100s at 2× throughput
+- 🎯 Moved object tracking entirely onto the GPU, cutting host CPU load **25×**
+- 🤖 Lately: making **AI agents** faster, cheaper and more reliable
+- 🎓 M.S. Electrical & Computer Engineering, University of Washington, Seattle
 
-🔬 **Research Assistant, UW - Autonomous Flight Systems Lab**
+### 🔧 Featured work
 
-Under the guidance of Prof. Karen Leung, I had the incredible opportunity to lead a team working on BVLOS (Beyond Visual Line of Sight) UAV systems tailored for wilderness search and rescue missions. Our project involved:
+| Project | What it does |
+|---|---|
+| [**AgentCoz**](https://github.com/sanghamitrajohri/agentcoz) | Autotuner for agent tool calls: profiles the critical path, picks direct / programmatic / async execution per tool, predicts the gain and verifies it live. On an agent it had never seen: **1.29× faster in 5/5 runs**, answers still correct. |
+| [**RecoverIQ**](https://github.com/sanghamitrajohri/recoveriq) | Cost-aware recovery for AI coding agents: picks the cheapest fix that works instead of retrying blindly. **42.9 clean fixes per dollar** vs 25.3 for hand-written rules, over 108 live runs. Demoed at AI Tinkerers × Women in AI, Seattle. |
+| [**KV-caching for nanoGPT**](https://github.com/sanghamitrajohri/Systems_ML) | KV-cache implementation for **2× faster per-token generation**, plus Nsight profiling of the Llama decode layer across batch sizes and sequence lengths. |
+| [**GDN kernels**](https://github.com/sanghamitrajohri/track-c-gdn) | Gated DeltaNet decode and prefill GPU kernels for the FlashInfer AI Kernel Generation Contest, MLSys 2026. |
 
-- **BVLOS UAV Systems:** Developing and deploying autonomous drones capable of operating beyond the visual line of sight to enhance search and rescue operations in challenging terrains.
-- **Vision Algorithms:** Implementing state-of-the-art vision algorithms for object detection and identification, enabling drones to locate and identify targets in vast wilderness areas.
-- **Pipeline Deployment:** Successfully deploying a comprehensive pipeline that integrates vision and path planning algorithms, ensuring seamless operation during flight tests.
+### 📄 Research
 
-Our work culminated in the publication of a research paper in AIAA Scitech 2024, showcasing our advancements and findings. You can read more about it [paper](https://arc.aiaa.org/doi/10.2514/6.2024-1695). Additionally, we conducted extensive flight testing to validate our system's performance, which you can watch [flight testing](https://www.youtube.com/@UWControlandTrustworthyR-nc8km).
+- **Beyond Visual Line-of-Sight UAV for Search and Locate Operations** — AIAA SciTech 2024. Relay-drone system that extends search radius 1.5× for wilderness search and rescue.
+- **Gait assessment with deep neural networks** — IEEE conference paper (2024) and a book chapter (2022) on classifying sensory gait signals.
 
-### 📚 Courses & Skills
+All publications: [Google Scholar](https://scholar.google.com/citations?user=mle4mlAAAAAJ&hl=en)
 
-Throughout my academic journey, I have undertaken various courses that have honed my skills in computer vision and robotics, including:
+### 🛠️ Toolbox
 
-- **Advanced Computer Vision:** Delving into the intricacies of image processing, object detection, and image segmentation techniques.
-- **Robotics Algorithms:** Learning and applying algorithms for robot motion planning, localization, and mapping.
-- **Machine Learning:** Gaining a deep understanding of machine learning principles and their applications in computer vision.
-- **Embedded Systems:** Developing proficiency in programming and deploying algorithms on embedded platforms like Jetson and RaspberryPi.
+**Inference & GPU:** CUDA, OpenCL, Nsight Systems, NVIDIA A100 & Jetson · **ML:** PyTorch, TensorFlow, OpenCV, Claude API · **Languages:** Python, C/C++, SQL · **Infra:** Docker, Kubernetes, MLflow, AWS, GCP
 
-### 🛠️ Technical Skills
+### 📫 Connect
 
-- **Programming Languages:** Python, C/C++, SQL
-- **Embedded Platforms:** Jetson (family), RaspberryPi (family), SiPeed (family), ESP32
-- **ML Frameworks & Software Tools:** PyTorch, TensorFlow, Keras, MavSDK, OpenCV, CUDA, OpenCL, SciPy, NumPy, Pandas, scikit-learn
-- **DevOps:** MLFlow, Kubernetes, CI/CD, Docker, GCP, AWS, Power BI, MS Excel, Git, Jira, Tableau
+[Website](https://sanghamitrajohri.github.io/) · [LinkedIn](https://www.linkedin.com/in/sanghamitra-johri/) · [Google Scholar](https://scholar.google.com/citations?user=mle4mlAAAAAJ&hl=en)
 
-### 🚀 Let's Connect!
-
-I'm always eager to collaborate on exciting projects and explore new opportunities in the fields of computer vision, robotics, and autonomous systems. Feel free to connect with me on [LinkedIn](https://www.linkedin.com/in/sanghamitra-johri/) 
-
----
-
-  
--  My resume  - https://drive.google.com/file/d/1wv8STWMYXXhqJ_bbGzRsyJ7euCNZK6EY/view?usp=sharing
-- 📫 How to reach me - https://www.linkedin.com/in/sanghamitra-johri/
-
-<!---
-sanghamitrajohri/sanghamitrajohri is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+Always happy to talk with people working on AI systems, inference and agents.
