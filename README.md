@@ -18,8 +18,8 @@ At **Armada** I build hardware-aware inference systems that decide which model, 
 |---|---|
 | [AgentCoz](https://github.com/sanghamitrajohri/agentcoz) | Autotuner that picks how each agent tool call should run, then verifies the gain live. 1.29× faster on an unseen agent. |
 | [RecoverIQ](https://github.com/sanghamitrajohri/recoveriq) | Cost-aware recovery for AI coding agents. 42.9 clean fixes per dollar vs 25.3 for hand-written rules. |
-| [KV caching](https://github.com/sanghamitrajohri/Systems_ML) | 2× faster token generation, with Nsight profiling of the Llama decode layer. |
-| [GDN kernels](https://github.com/sanghamitrajohri/track-c-gdn) | Gated DeltaNet GPU kernels, MLSys 2026 contest. |
+| [KV&nbsp;caching](https://github.com/sanghamitrajohri/Systems_ML) | 2× faster token generation, with Nsight profiling of the Llama decode layer. |
+| [GDN&nbsp;kernels](https://github.com/sanghamitrajohri/track-c-gdn) | Gated DeltaNet GPU kernels, MLSys 2026 contest. |
 
 ### Connect
 
