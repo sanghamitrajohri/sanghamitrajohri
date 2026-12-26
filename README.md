@@ -1,13 +1,13 @@
-## Hi, I'm Sanghamitra 👋
+## Hi, I'm Sanghamitra
 
 I'm an **AI Inference Engineer at Armada** (Bellevue, WA), building real-time computer-vision and multimodal inference systems on NVIDIA GPUs. I work on where performance is actually lost — memory bandwidth, CPU–GPU synchronization, batching — from cloud A100s down to Jetson boards on drones.
 
-- ⚡ Scaled production vision pipelines from **10 to 100+ concurrent video streams** on A100s at 2× throughput
-- 🎯 Moved object tracking entirely onto the GPU, cutting host CPU load **25×**
-- 🤖 Lately: making **AI agents** faster, cheaper and more reliable
-- 🎓 M.S. Electrical & Computer Engineering, University of Washington, Seattle
+- Scaled production vision pipelines from **10 to 100+ concurrent video streams** on A100s at 2× throughput
+- Moved object tracking entirely onto the GPU, cutting host CPU load **25×**
+- Lately: making **AI agents** faster, cheaper and more reliable
+- M.S. Electrical & Computer Engineering, University of Washington, Seattle
 
-### 🔧 Featured work
+### Featured work
 
 | Project | What it does |
 |---|---|
@@ -16,7 +16,7 @@ I'm an **AI Inference Engineer at Armada** (Bellevue, WA), building real-time co
 | [**KV-caching for nanoGPT**](https://github.com/sanghamitrajohri/Systems_ML) | KV-cache implementation for **2× faster per-token generation**, plus Nsight profiling of the Llama decode layer across batch sizes and sequence lengths. |
 | [**GDN kernels**](https://github.com/sanghamitrajohri/track-c-gdn) | Gated DeltaNet decode and prefill GPU kernels for the FlashInfer AI Kernel Generation Contest, MLSys 2026. |
 
-### 📫 Connect
+### Connect
 
 [Website](https://sanghamitrajohri.github.io/) · [LinkedIn](https://www.linkedin.com/in/sanghamitra-johri/) · [Google Scholar](https://scholar.google.com/citations?user=mle4mlAAAAAJ&hl=en)
 
