@@ -1,23 +1,21 @@
 ## Hi, I'm Sanghamitra
 
-I'm an **AI Inference Engineer at Armada** (Bellevue, WA), building real-time computer-vision and multimodal inference systems on NVIDIA GPUs. I work on where performance is actually lost — memory bandwidth, CPU–GPU synchronization, batching — from cloud A100s down to Jetson boards on drones.
+I'm an AI Inference Engineer at **Armada**, building real-time computer-vision and multimodal inference systems on NVIDIA GPUs. I work on where performance is actually lost: memory bandwidth, CPU–GPU synchronization and batching, from cloud A100s down to Jetson boards on drones.
 
-- Scaled production vision pipelines from **10 to 100+ concurrent video streams** on A100s at 2× throughput
-- Moved object tracking entirely onto the GPU, cutting host CPU load **25×**
-- Lately: making **AI agents** faster, cheaper and more reliable
-- M.S. Electrical & Computer Engineering, University of Washington, Seattle
+- Scaled production vision pipelines from 10 to **100+ concurrent video streams** at 2× throughput
+- Moved object tracking fully onto the GPU, cutting host CPU load **25×**
+- Lately: making AI agents faster, cheaper and more reliable
+- M.S. Electrical & Computer Engineering, University of Washington
 
 ### Featured work
 
-| Project | What it does |
+| Project | |
 |---|---|
-| [**AgentCoz**](https://github.com/sanghamitrajohri/agentcoz) | Autotuner for agent tool calls: profiles the critical path, picks direct / programmatic / async execution per tool, predicts the gain and verifies it live. On an agent it had never seen: **1.29× faster in 5/5 runs**, answers still correct. |
-| [**RecoverIQ**](https://github.com/sanghamitrajohri/recoveriq) | Cost-aware recovery for AI coding agents: picks the cheapest fix that works instead of retrying blindly. **42.9 clean fixes per dollar** vs 25.3 for hand-written rules, over 108 live runs. Demoed at AI Tinkerers × Women in AI, Seattle. |
-| [**KV-caching for nanoGPT**](https://github.com/sanghamitrajohri/Systems_ML) | KV-cache implementation for **2× faster per-token generation**, plus Nsight profiling of the Llama decode layer across batch sizes and sequence lengths. |
-| [**GDN kernels**](https://github.com/sanghamitrajohri/track-c-gdn) | Gated DeltaNet decode and prefill GPU kernels for the FlashInfer AI Kernel Generation Contest, MLSys 2026. |
+| [AgentCoz](https://github.com/sanghamitrajohri/agentcoz) | Autotuner that picks how each agent tool call should run, then verifies the gain live. 1.29× faster on an unseen agent. |
+| [RecoverIQ](https://github.com/sanghamitrajohri/recoveriq) | Cost-aware recovery for AI coding agents. 42.9 clean fixes per dollar vs 25.3 for hand-written rules. |
+| [KV-caching for nanoGPT](https://github.com/sanghamitrajohri/Systems_ML) | 2× faster token generation, with Nsight profiling of the Llama decode layer. |
+| [GDN kernels](https://github.com/sanghamitrajohri/track-c-gdn) | Gated DeltaNet GPU kernels for the FlashInfer kernel contest, MLSys 2026. |
 
 ### Connect
 
 [Website](https://sanghamitrajohri.github.io/) · [LinkedIn](https://www.linkedin.com/in/sanghamitra-johri/) · [Google Scholar](https://scholar.google.com/citations?user=mle4mlAAAAAJ&hl=en)
-
-Always happy to talk with people working on AI systems, inference and agents.
