@@ -16,17 +16,6 @@ I'm an **AI Inference Engineer at Armada** (Bellevue, WA), building real-time co
 | [**KV-caching for nanoGPT**](https://github.com/sanghamitrajohri/Systems_ML) | KV-cache implementation for **2× faster per-token generation**, plus Nsight profiling of the Llama decode layer across batch sizes and sequence lengths. |
 | [**GDN kernels**](https://github.com/sanghamitrajohri/track-c-gdn) | Gated DeltaNet decode and prefill GPU kernels for the FlashInfer AI Kernel Generation Contest, MLSys 2026. |
 
-### 📄 Research
-
-- **Beyond Visual Line-of-Sight UAV for Search and Locate Operations** — AIAA SciTech 2024. Relay-drone system that extends search radius 1.5× for wilderness search and rescue.
-- **Gait assessment with deep neural networks** — IEEE conference paper (2024) and a book chapter (2022) on classifying sensory gait signals.
-
-All publications: [Google Scholar](https://scholar.google.com/citations?user=mle4mlAAAAAJ&hl=en)
-
-### 🛠️ Toolbox
-
-**Inference & GPU:** CUDA, OpenCL, Nsight Systems, NVIDIA A100 & Jetson · **ML:** PyTorch, TensorFlow, OpenCV, Claude API · **Languages:** Python, C/C++, SQL · **Infra:** Docker, Kubernetes, MLflow, AWS, GCP
-
 ### 📫 Connect
 
 [Website](https://sanghamitrajohri.github.io/) · [LinkedIn](https://www.linkedin.com/in/sanghamitra-johri/) · [Google Scholar](https://scholar.google.com/citations?user=mle4mlAAAAAJ&hl=en)
